@@ -1,7 +1,6 @@
 # 👋🏾 Hi, I’m TeMecha (MsGem0523) 💎♊️
 
-**Aspiring Software Engineer | Full-Stack Developer (in progress)**  
-Backend-leaning • Learning intentionally • Building step by step
+**Software Engineer**  
 
 ---
 
