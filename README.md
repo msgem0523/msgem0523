@@ -1,79 +1,127 @@
-# 👋🏾 Hi, I’m TeMecha (MsGem0523) 💎♊️
+# 👋🏾 Hi, I'm TeMecha (MsGem0523) 💎♊️
 
-**Software Engineer**  
+**Software Engineer & IT Systems Professional | U.S. Air Force Veteran**
 
----
+I’m a software engineer with a technical background that started long before I wrote my first React component.
 
-## 🧠 About Me
+My career began in the U.S. Air Force, where I supported mission-critical IT systems, networks, users, and secure computing environments. Since then, my experience has spanned enterprise technical support, healthcare, government IT, and software engineering.
 
-I’m a software developer actively **building my foundation** in JavaScript, backend development, and full-stack applications.  
-My learning journey has included frontend projects with React, backend APIs using Express, and database-driven applications with MongoDB.
+Today, I bring that systems mindset into development — building full-stack applications, contributing to open-source projects, and continuing to deepen my skills in backend development, APIs, application architecture, and accessible software.
 
-I’m still learning — and I’m honest about that — but I take my growth seriously and focus on understanding *why* things work, not just making them run.
-
-Areas I’m especially interested in:
-- Backend development and APIs
-- Data flow between frontend and backend
-- Application structure and organization
-- Healthcare and wellness-focused technology
+I especially enjoy understanding how the pieces of an application connect: from the user interface, through the API, all the way to the database.
 
 ---
 
-## 🛠️ What I’m Working With
+## 🚀 What I'm Building & Contributing To
 
-**Languages**
-- JavaScript (ES6+)
+### 🌱 GrowthGuard — Pediatric Health Tracker
 
-**Frontend**
-- React
-- Vite
-- HTML, CSS
+A full-stack MERN application designed to help parents organize and track their children's health information.
 
-**Backend**
-- Node.js
-- Express
-- MongoDB / Mongoose
+**Tech:** React • Node.js • Express • MongoDB • Mongoose • JavaScript
 
-**Tools**
-- Git & GitHub
-- Postman
-- VS Code
-- npm
+I'm continuing to develop and improve GrowthGuard with a focus on:
+
+- Child and medical record management
+- RESTful API design
+- Authentication and validation
+- Frontend/backend data flow
+- Project structure and maintainability
+- Privacy-conscious application design
+- Developer tooling and documentation
+
+🔗 **Repository:** https://github.com/msgem0523/GrowthGuard
+
+### 🫡 Vets Who Code — Open-Source Contributor
+
+I contribute to the Vets Who Code open-source application through GitHub issues, feature development, testing, code review, and pull requests.
+
+Recent work includes:
+
+- Enhanced GitHub profile data fetching
+- GitHub profile-to-user data mapping
+- Authentication workflow improvements
+- Automated testing
+- Documentation and contributor workflow improvements
+- Reviewing community pull requests
+
+Working in an established codebase has strengthened my ability to read unfamiliar code, understand existing architecture, collaborate through Git, and make focused changes without disrupting surrounding functionality.
+
+### 💻 Griffton's Tech Consulting
+
+A React/Vite business website that also serves as an ongoing space for me to practice production-minded frontend development and GitHub workflows.
+
+**Tech:** React • Vite • React Router • JavaScript • CSS
+
+Recent work includes:
+
+- Reusable design-system components
+- Shared navigation and layout architecture
+- Responsive behavior
+- SEO and social metadata
+- Accessibility improvements
+- Site interactions
+- GitHub issue and pull-request workflows
+
+🔗 **GitHub:** https://github.com/msgem0523/grifftontechconsulting
 
 ---
 
-## 🚀 Projects I’m Learning Through
+## 🛠️ Technical Toolkit
 
-### 🌱 Capstone Project (Full-Stack)
-- **Frontend (React + Vite):**  
-  https://github.com/msgem0523/capstonefrontend
-- **Backend (Express + MongoDB):**  
-  https://github.com/msgem0523/capstonebackend
+**Languages**  
+JavaScript • Python • SQL • HTML5 • CSS3
 
-This project helped me connect frontend and backend concepts, work with APIs, and understand how data moves through an application.
+**Frontend**  
+React • Vite • React Router • Responsive Design
 
-### 📊 Backend & JavaScript Practice
-- **SBA318** — Express server fundamentals  
-- **SBA319** — MongoDB CRUD API  
-- **SBA316 / SBA308** — JavaScript and DOM basics  
+**Backend & APIs**  
+Node.js • Express • RESTful APIs
 
-These repositories reflect my learning progression and problem-solving process.
+**Databases**  
+MongoDB • Mongoose • MySQL
+
+**Development Workflow**  
+Git • GitHub • GitHub Actions • CI/CD • Postman • VS Code • npm
+
+**Practices**  
+Agile • Scrum • Test-Driven Development • SDLC • Code Review • Open-Source Collaboration
+
+**IT Systems & Support**  
+Active Directory • Remedy • ServiceNow • Windows • macOS • iOS • Hardware/Software Troubleshooting • Networking
+
+---
+
+## 🫡 Where It Started
+
+Before software engineering, I built my technical foundation in the **United States Air Force** as a Knowledge Operations Manager and Client Support Administrator with the 340th Weapons Squadron at Barksdale AFB.
+
+My work included supporting secure and classified computing environments, systems and network administration, Active Directory, technical troubleshooting, IT asset management, information assurance, and Tier II support.
+
+That experience still influences how I approach software today: understand the system, document the problem, protect the data, troubleshoot methodically, and build solutions that work for the people using them.
 
 ---
 
 ## 🎯 Current Focus
 
-- Strengthening JavaScript fundamentals
-- Becoming more comfortable with backend logic
-- Improving confidence explaining my code
-- Writing clearer documentation for my projects
+Right now, I'm focused on:
+
+- Backend development and API design
+- Full-stack application architecture
+- Open-source software development
+- Testing and maintainable code
+- Accessibility and user-centered development
+- Healthcare technology
+- Building software that solves real problems
+
+I'm especially interested in opportunities where my background in **software engineering, IT systems, technical support, and secure environments** can work together rather than live in separate boxes.
 
 ---
 
-## 🤝 Let’s Connect
+## 🤝 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/temecha-griffin  
-- 📧 Email: msgem0523@gmail.com  
+💼 **LinkedIn:** https://www.linkedin.com/in/temecha-griffin  
+📧 **GitHub & Contributor Contact:** msgem0523@gmail.com
 
 ---
 
