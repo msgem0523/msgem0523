@@ -63,7 +63,7 @@ Recent work includes:
 - Site interactions
 - GitHub issue and pull-request workflows
 
-🔗 **GitHub:** https://github.com/msgem0523/grifftontechconsulting
+🔗 **Repository:** https://github.com/msgem0523/grifftontechconsulting
 
 ---
 
